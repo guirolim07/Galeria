@@ -1,0 +1,124 @@
+
+
+body{
+    height: 10px;
+    background-color: rgb(12, 12, 12);
+    }
+
+ img{
+
+height: 400px;
+border-radius: 8px ;
+width: 500px;
+margin: 10px;
+
+
+
+
+}
+
+
+.social-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.social-container2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.social-container3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Countach {
+    transition: 1s;
+    
+}
+.Countach:hover{
+    padding: 20px 40px;
+
+
+}
+.AventadorLp780 {
+    transition: 1s;
+}
+.AventadorLp780:hover{
+    padding: 20px 50px;
+}
+.Veneno {
+    transition: 1s;
+
+}
+.Veneno:hover{
+    padding: 20px 50px;
+}
+.SianFKP37 {
+    transition: 1s;
+    
+}
+.SianFKP37:hover{
+    padding: 20px 50px;
+}
+.AventadorSVJ {
+    transition: 1s;
+
+}
+.AventadorSVJ:hover{
+    padding: 20px 50px;
+}
+.Revuelto {
+    transition: 1s;
+
+}
+.Revuelto:hover{
+    padding: 20px 50px;
+}
+.Centenario {
+    transition: 1s;
+
+}
+.Centenario:hover{
+    padding: 20px 50px;
+}
+.AventadorS {
+    transition: 1s;
+
+}
+.AventadorS:hover{
+    padding: 20px 50px;
+}
+.Temerario {
+    transition: 1s;
+    
+    
+}
+.Temerario:hover{
+    padding: 20px 50px;
+    
+
+}
+
+
+
+
+
+
+
+main {
+padding: 50px;
+
+
+
+}
+h1 {
+    color: rgb(255, 255, 255);
+    text-align: center;
+    font-size: 95px;
+    text-shadow: 2px 2px 5px rgb(242, 0, 0);
+    
+}
